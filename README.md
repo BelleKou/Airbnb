@@ -3,7 +3,7 @@
 This repository contains the analysis and findings from an investigation into Airbnb's guest-host matching process in Rio de Janeiro. The goal of the project was to identify key opportunities to increase bookings and provide data-driven recommendations for improving conversion rates.
 
 ## Dataset
-The dataset for this analysis can be downloaded [here](link-to-dataset).
+The dataset for this analysis can be downloaded [here](https://github.com/BelleKou/Airbnb/tree/main/Airbnb).
 
 ## Context
 The sharing economy is playing an increasingly important role in the tourism industry, with a growing number of individuals acting as either guests or hosts. This trend offers a viable alternative to conventional services and enables tourists to personalize their trips, resulting in enriched experiences. This paper aims to investigate the factors that affect the success rate and speed of bookings in the guest booking process by utilizing funnel analysis, segmentation analysis, and cohort analysis. The study focuses on various factors, including booking channel, host involvement, listing reputation, guest profile, and guest type. The results demonstrate that the success rate of bookings varies depending on the booking channel used (contact me, book it, and instant book), and active engagement and first impression between guests and hosts are two crucial factors in achieving successful bookings.
@@ -88,6 +88,6 @@ Leverage price elasticity analysis to optimize pricing and revenue without negat
 
 ## Slides and Appendix
 
-Please refer to the attached [slides](link-to-slides) for a summary of the findings and recommendations. The appendix contains additional content, including code snippets and workbooks used for the analysis.
+Please refer to the attached [slides](https://github.com/BelleKou/Airbnb/blob/main/Airbnb/Airbnb.pdf) for a summary of the findings and recommendations. The appendix contains additional content, including code snippets and workbooks used for the analysis.
 
 Thank you for your interest in this A/B test analysis. Should you have any further questions or require additional information, please feel free to reach out to us.
